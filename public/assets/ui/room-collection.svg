@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-label="Collection room">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#181916"/><stop offset="1" stop-color="#3c331f"/></linearGradient>
+  </defs>
+  <rect width="320" height="190" rx="18" fill="url(#bg)"/>
+  <path d="M54 54h212v104H54z" fill="#1d1b17" stroke="#caa85c" stroke-width="5"/>
+  <path d="M75 77h38v58H75zM132 77h55v58h-55zM207 77h38v58h-38z" fill="#2a241b" stroke="#8d7442" stroke-width="4"/>
+  <path d="M94 87l9 17 19 3-14 13 3 19-17-9-17 9 3-19-14-13 19-3z" fill="#d6a84f"/>
+  <circle cx="160" cy="106" r="23" fill="#4d6171" stroke="#d6a84f" stroke-width="4"/>
+  <path d="M226 92l17 28h-34z" fill="#855c9b" stroke="#d6a84f" stroke-width="4"/>
+  <path d="M62 42h196M72 149h176" stroke="#fff2b8" stroke-opacity=".22" stroke-width="4" stroke-linecap="round"/>
+</svg>

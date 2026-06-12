@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-label="Codex room">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#171620"/><stop offset="1" stop-color="#2e2444"/></linearGradient>
+  </defs>
+  <rect width="320" height="190" rx="18" fill="url(#bg)"/>
+  <path d="M88 45h100c28 0 50 22 50 50s-22 50-50 50H88z" fill="#201c2b" stroke="#bca4e8" stroke-width="5"/>
+  <path d="M103 62h78c19 0 34 15 34 34s-15 34-34 34h-78z" fill="#161421" stroke="#6f88b8" stroke-width="4"/>
+  <path d="M126 78h56M126 96h69M126 114h44" stroke="#e6d8ff" stroke-opacity=".66" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="229" cy="52" r="17" fill="#7e66b6" stroke="#e6d8ff" stroke-width="4"/>
+  <path d="M229 34v36M211 52h36" stroke="#e6d8ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M66 67l20-20M66 47l20 20M247 132l24-24M247 108l24 24" stroke="#d6a84f" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-label="Realm board">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#171b20"/><stop offset="1" stop-color="#2f2418"/></linearGradient>
+    <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#f3d17a"/><stop offset="1" stop-color="#9a6b31"/></linearGradient>
+  </defs>
+  <rect width="320" height="190" rx="18" fill="url(#bg)"/>
+  <path d="M27 42h266M27 95h266M27 148h266M72 25v140M160 25v140M248 25v140" stroke="#fff0b0" stroke-opacity=".08"/>
+  <path d="M62 122c37-37 58 7 88-30 27-33 56-7 86-41" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="62" cy="122" r="15" fill="#314c38" stroke="#d7b967" stroke-width="4"/>
+  <circle cx="150" cy="92" r="15" fill="#513633" stroke="#d7b967" stroke-width="4"/>
+  <circle cx="236" cy="51" r="15" fill="#2b4662" stroke="#d7b967" stroke-width="4"/>
+  <path d="M160 32l8 17 18 2-13 13 3 18-16-9-16 9 3-18-13-13 18-2z" fill="#f1d786"/>
+</svg>

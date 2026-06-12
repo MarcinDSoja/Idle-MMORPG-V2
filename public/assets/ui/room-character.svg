@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-label="Hero room">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101a22"/><stop offset="1" stop-color="#24394b"/></linearGradient>
+    <linearGradient id="steel" x1="0" x2="1"><stop stop-color="#d8edf4"/><stop offset="1" stop-color="#5e91aa"/></linearGradient>
+  </defs>
+  <rect width="320" height="190" rx="18" fill="url(#bg)"/>
+  <path d="M160 28l72 24v42c0 42-29 70-72 83-43-13-72-41-72-83V52z" fill="#172433" stroke="#9dccde" stroke-opacity=".42" stroke-width="4"/>
+  <path d="M160 49l42 14v32c0 25-16 44-42 55-26-11-42-30-42-55V63z" fill="#22364a" stroke="#d7e7ee" stroke-opacity=".28" stroke-width="3"/>
+  <path d="M160 57v80M126 84h68" stroke="url(#steel)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="87" cy="47" r="12" fill="#f2c96d"/><circle cx="235" cy="137" r="10" fill="#69b6d3"/>
+  <path d="M63 130h36M81 112v36M230 45h42M251 24v42" stroke="#d7e7ee" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/>
+</svg>

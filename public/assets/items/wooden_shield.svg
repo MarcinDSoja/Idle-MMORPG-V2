@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" fill="none"/>
+  <path d="M18 10h28v8h6v18h-6v10h-8v8H26v-8h-8V36h-6V18h6z" fill="#54341f"/>
+  <rect x="22" y="14" width="20" height="30" fill="#8d5a32"/>
+  <rect x="30" y="14" width="4" height="34" fill="#55321c"/>
+  <rect x="18" y="22" width="28" height="5" fill="#b68446"/>
+  <rect x="22" y="32" width="20" height="4" fill="#c29252"/>
+</svg>

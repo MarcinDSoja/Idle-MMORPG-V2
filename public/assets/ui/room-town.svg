@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-label="Town room">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#201713"/><stop offset="1" stop-color="#47311e"/></linearGradient>
+  </defs>
+  <rect width="320" height="190" rx="18" fill="url(#bg)"/>
+  <path d="M0 151h320v39H0z" fill="#151312"/>
+  <path d="M43 151V82l44-35 44 35v69M145 151V67h72v84M233 151V93l31-25 31 25v58" fill="#332820" stroke="#c69b55" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M35 86l52-42 52 42M137 67h88M227 95l37-31 38 31" fill="none" stroke="#f0cd78" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70" y="109" width="34" height="42" rx="4" fill="#171513" stroke="#8a6a3c" stroke-width="3"/>
+  <rect x="164" y="90" width="34" height="25" fill="#19252a" stroke="#8a6a3c" stroke-width="3"/>
+  <circle cx="246" cy="43" r="15" fill="#f2c96d" opacity=".86"/>
+</svg>
